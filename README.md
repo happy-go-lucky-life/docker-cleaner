@@ -55,7 +55,8 @@ docker-cleaner clean
 ```
 
 > **注:** `cargo install` コマンドは実行ファイルを `~/.cargo/bin/` に配置します。<br />
-> このディレクトリが `$PATH` に含まれていることを確認してください。含まれていない場合は、以下を `.bashrc` や `.zshrc` に追加してください
+> このディレクトリが `$PATH` に含まれていることを確認してください。<br />
+> 含まれていない場合は、以下を `.bashrc` や `.zshrc` に追加してください
 >
 > ```bash
 > export PATH="$HOME/.cargo/bin:$PATH"
