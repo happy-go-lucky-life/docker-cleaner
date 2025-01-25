@@ -23,8 +23,8 @@ Dockerの未使用リソース（コンテナ、イメージ、ネットワー�
 2. リポジトリをクローンします。
 
    ```bash
-   git clone <リポジトリURL>
-   cd <リポジトリ名>
+   git clone git@github.com:happy-go-lucky-life/docker-cleaner.git
+   cd docker-cleaner
    ```
 
 3. ツールをビルドします。
