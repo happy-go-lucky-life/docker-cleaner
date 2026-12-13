@@ -149,3 +149,7 @@ docker-cleaner clean-all
 ## 注意事項
 - `clean` や `clean-all` コマンドを使用すると、復元できない削除が行われます。
 - 必要なデータがないことを確認してから実行してください。
+
+## Note
+
+A short note added to try a pull request from a fork.
